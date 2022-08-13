@@ -1,0 +1,1 @@
+- There was a time that channel config files, MSPROOT is stored in `~/Documents/delphi-fabric/...`. Now they are moved to `~/delphi-fabric/...` for easier adopting non-desktop Linux server OS without default `Documents` folder.
